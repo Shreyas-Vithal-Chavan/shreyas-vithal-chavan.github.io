@@ -12,12 +12,11 @@ Looking for **full-time roles from May 2027** in robotics, lab automation, and b
 
 ## Featured projects
 
+- **Furuta Pendulum** — LQR, PFL, and sliding-mode control deployed to Quanser hardware
+- **Elephant-Trunk Continuum Arm** — six-module soft pneumatic arm; Lagrangian model and IMU sensing
 - **Pipetting-Robot Accuracy** — OT-2 vs. CyBio FeliX accuracy and precision across liquids, speeds, and dispense modes
+- **Biomolecular Pulse Generation** — resource-aware design rules for gene-circuit pulse generators
 - **β-Carotene Pathway in Yeast** — Gibson, Golden Gate, and TAR assembly at Cold Spring Harbor Asia (Youth Innovation Award)
-
-- **Furuta Pendulum** — Swing-up and stabilization with PFL, LQR, and SMC; deployed to hardware
-- **Elephant-Trunk Continuum Arm** — Lagrangian continuum dynamics with IMU-based hardware-in-the-loop validation
-- **Biomolecular Pulse Generation** — Antithetic-sequestration feedforward control via singular perturbation
 - **Inverse Heat Transfer** — ANN-regularized flux estimation verified in ANSYS
 
 ## Contact
